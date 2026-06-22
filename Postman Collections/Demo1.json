@@ -1,0 +1,31 @@
+{
+	"info": {
+		"_postman_id": "1767bcc4-048f-4279-acc8-5715e2eba8fc",
+		"name": "Demo1inclass",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "POST METHOD",
+			"id": "69e37ad3-beb7-462b-8894-88edde73e35e",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Apple MacBook Pro 17\",\r\n  \"data\": {\r\n    \"year\": 2027,\r\n    \"price\": 1849.99,\r\n    \"CPU model\": \"Intel Core i9\",\r\n    \"Hard disk size\": \"1 GB\"\r\n  }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "https://api.restful-api.dev/collections/products/objects"
+			},
+			"response": []
+		}
+	]
+}
